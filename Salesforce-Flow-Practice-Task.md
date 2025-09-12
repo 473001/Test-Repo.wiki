@@ -5,16 +5,14 @@ Your company wants to automate the onboarding process for new customers (Account
 
 Requirements:
 
-Trigger:
-
+**Trigger:**
 The flow should start automatically when a new Account with the type “Customer” is created.
-Initial Actions:
 
+**Initial Actions:**
 Create a related Contact (primary) for the Account with default fields (e.g., First Name = “Primary”, Last Name = Account Name + “Contact”, Email = Account Email).
 Create an onboarding Case for the Account, assigning it to the “Onboarding” queue.
 
-Decision Logic:
-
+**Decision Logic:**
 If the Account’s industry is “Technology”, assign the Case a priority of “High”; otherwise, set to “Normal”.
 If the Account’s annual revenue is over $1,000,000, create an Opportunity (type = “New Business”, Stage = “Prospecting”).
 
